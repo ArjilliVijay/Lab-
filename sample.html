@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills & Technologies</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fceefd;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+    }
+
+    .skills-section {
+      max-width: 1000px;
+      margin: 50px auto;
+      text-align: center;
+    }
+
+    .skills-section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+
+    /* Tabs */
+    .tabs {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-bottom: 30px;
+    }
+
+    .tab {
+      padding: 10px 25px;
+      border-radius: 25px;
+      background: #f2f2f2;
+      cursor: pointer;
+      font-weight: bold;
+      border: 2px solid transparent;
+      transition: 0.3s ease;
+    }
+
+    .tab.active {
+      background: #a855f7;
+      color: white;
+      box-shadow: 0px 4px 6px rgba(0,0,0,0.2);
+    }
+
+    /* Card Grid */
+    .bondom-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      justify-items: center;
+    }
+
+    .bondom {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      text-align: left;
+      width: 100%;
+      transition: transform 0.3s ease;
+      margin-bottom: 15px;
+    }
+
+    .bondom:hover {
+      transform: translateY(-5px);
+    }
+
+    .bondom h3 {
+      font-size: 1.2rem;
+      margin: 0 0 10px;
+    }
+
+    .bondom p {
+      font-size: 0.9rem;
+      color: #555;
+    }
+
+    /* Hide content by default */
+    .tab-content {
+      display: none;
+    }
+    .tab-content.active {
+      display: grid;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="skills-section">
+    <h2>Skills & Technologies</h2>
+
+    <!-- Tabs -->
+    <div class="tabs">
+      <div class="tab active" data-target="languages">Languages</div>
+      <div class="tab" data-target="frameworks">Frameworks</div>
+      <div class="tab" data-target="tools">Tools</div>
+    </div>
+
+    <!-- Languages -->
+    <div id="languages" class="card-container tab-content active">
+      <div class="bondom">
+        <h3>🐍 Python</h3>
+        <p>Extensive experience with data processing and machine learning projects.</p>
+      </div>
+      <div class="bondom">
+        <h3>☕ Java</h3>
+        <p>Proficient in OOP principles and enterprise application development.</p>
+      </div>
+      <div class="bondom">
+        <h3>⚡ C</h3>
+        <p>Strong understanding of data structures and algorithms implementation.</p>
+      </div>
+      <div class="bondom">
+        <h3>🚀 JavaScript</h3>
+        <p>Building interactive web applications and handling user interactions.</p>
+      </div>
+      <div class="bondom">
+        <h3>💾 SQL</h3>
+        <p>Skilled in database design, optimization, and complex queries.</p>
+      </div>
+    </div>
+
+    <!-- Frameworks -->
+    <div id="frameworks" class="card-container tab-content">
+      <div class="bondom">
+        <h3>⚛️ React</h3>
+        <p>Building dynamic and interactive single-page applications.</p>
+      </div>
+      <div class="bondom">
+        <h3>📦 Node.js</h3>
+        <p>Developing scalable backend services with JavaScript runtime.</p>
+      </div>
+      <div class="bondom">
+        <h3>🎨 Bootstrap</h3>
+        <p>Creating responsive, mobile-first websites quickly.</p>
+      </div>
+      <div class="bondom">
+        <h3>🔥 Django</h3>
+        <p>High-level Python framework for rapid web development.</p>
+      </div>
+    </div>
+
+    <!-- Tools -->
+    <div id="tools" class="card-container tab-content">
+      <div class="bondom">
+        <h3>🐙 Git & GitHub</h3>
+        <p>Version control and collaborative development workflows.</p>
+      </div>
+      <div class="bondom">
+        <h3>📊 VS Code</h3>
+        <p>Powerful code editor with extensions for every stack.</p>
+      </div>
+      <div class="bondom">
+        <h3>☁️ AWS</h3>
+        <p>Cloud services for scalable hosting and deployment.</p>
+      </div>
+      <div class="bondom">
+        <h3>🐳 Docker</h3>
+        <p>Containerization for consistent and portable environments.</p>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const tabs = document.querySelectorAll(".tab");
+    const contents = document.querySelectorAll(".tab-content");
+
+    tabs.forEach(tab => {
+      tab.addEventListener("click", () => {
+        // remove active state from tabs
+        tabs.forEach(t => t.classList.remove("active"));
+        tab.classList.add("active");
+
+        // hide all contents
+        contents.forEach(c => c.classList.remove("active"));
+
+        // show target content
+        document.getElementById(tab.dataset.target).classList.add("active");
+      });
+    });
+  </script>
+
+</body>
+</html>

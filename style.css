@@ -1,0 +1,1711 @@
+*{
+      margin: 0;
+      padding: 0;
+      list-style: none;
+}
+.navbar{
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      padding-left: 64.75px;
+      padding-right: 64.75px;
+        transition: all 0.3s ease;
+      position: fixed;
+      width: 100%;
+      z-index: 1000;
+      height: 90px;
+      align-items: center;
+
+       inset: 0;
+  background: white;
+  background: radial-gradient(125% 125% at 50% 10%, #fff 40%, rgb(255, 255, 255) 100%);
+  
+  
+      
+}
+  .navbar.scrolled{
+    
+    background: rgba(17, 25, 40, 0.35);
+    
+    backdrop-filter: saturate(160%) blur(12px);
+    -webkit-backdrop-filter: saturate(160%) blur(12px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+
+
+    @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+    .navbar.scrolled {
+      
+      background: rgba(17, 25, 40, 0.85);
+    }
+  }
+.logo{
+      height: 110px;
+      width: 200px;
+}
+.element{
+      text-decoration: none;
+      font-size: 23px;
+      color: #111827;
+      cursor: pointer;
+      font-weight: 700;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      padding-right: 40px;
+}
+.elemen{
+      text-decoration: none;
+      font-size: 23px;
+      color: #111827;
+      cursor: pointer;
+      font-weight: 700;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      padding-right: 200px;
+}
+.ty{
+      font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      font-weight: 600;
+      color:#5e2cb6;
+}
+.wel{
+      font-family: raleway;
+      font-size: 45px;
+      color: #000;
+      font-weight: 700;
+      padding-left: 100px;
+}
+.com{
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      font-size: 45px;
+      font-weight: 700;
+      color: #5E2CB6;
+}
+.element:hover{
+      color: #008CFF;
+      
+      
+
+}
+.elemen:hover{
+      color: #008CFF;
+
+}
+.bo{
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      
+  inset: 0;
+  width: 100%;
+  height: 875px;
+  background: white;
+  background: radial-gradient(125% 125% at 50% 10%, #fff 40%, #63e 100%);
+  z-index: -10;
+}
+.bo-right{
+      padding-right: 250px;
+      padding-top: 170px;
+}
+.vijju{
+      height: 430px;
+      padding-top: 15px;
+      border: 5px solid #7C3AED;
+      box-shadow: 2px 2px 4px 2px solid #fff;
+      width: 350px;
+      background-color: #0D0E10;
+      border-radius: 50%;
+}
+.part{
+      height: 700px;
+}
+.part-1{
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+}
+.part-left{
+      border: 1px solid transparent;
+      box-shadow:0 20px 25px -5px rgb(0 0 0 /.1);
+      text-align: center;
+      width: 500px;
+      height: 240px;
+      align-content: center;
+      margin-left: 150px;
+      margin-top: 50px;
+      border-radius: 20px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      color: #525050;
+      padding-left: 30px;
+      padding-right: 30px;
+      background-color: #F8E7F8;
+       opacity: 0;
+      transform: translateY(50px);
+      animation: fadeInUp 1s ease forwards;
+      
+}
+  @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+     @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+     @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+     @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+      .part-left:hover {
+      transform: translateY(-10px) scale(1.03);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+     .part1-left:hover {
+      transform: translateY(-10px) scale(1.03);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+     .part-right:hover {
+      transform: translateY(-10px) scale(1.03);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+     .part1-right:hover {
+      transform: translateY(-10px) scale(1.03);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    .part-left:nth-child(1) { animation-delay: 0.2s; }
+    .part1-left:nth-child(2) { animation-delay: 0.4s; }
+    .part-right:nth-child(3) { animation-delay: 0.6s; }
+    .part1-right:nth-child(4) { animation-delay: 0.8s; }
+
+.part1-left{
+      border: 1px solid transparent;
+      box-shadow:0 20px 25px -5px rgb(0 0 0 /.1);
+      text-align: center;
+      width: 500px;
+      height: 240px;
+      align-content: center;
+      margin-left: 150px;
+      margin-top: 50px;
+      border-radius: 20px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      color: #525050;
+      padding-left: 30px;
+      padding-right: 30px;
+      background-color:#D3FCED;
+      opacity: 0;
+      transform: translateY(50px);
+      animation: fadeInUp 1s ease forwards;
+      
+}
+.part-right{
+       border: 1px solid transparent;
+       box-shadow:0 20px 25px -5px rgb(0 0 0 /.1);
+      text-align: center;
+      width: 500px;
+       height: 240px;
+      align-content: center;
+      margin-right: 150px;
+      margin-top: 50px;
+      border-radius: 20px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      color: #2a2a2a;
+       padding-left: 30px;
+      padding-right: 30px;
+      background-color: #DDE8FE;
+      opacity: 0;
+      transform: translateY(50px);
+      animation: fadeInUp 1s ease forwards;
+      
+}
+.part1-right{
+       border: 1px solid transparent;
+       box-shadow:0 20px 25px -5px rgb(0 0 0 /.1);
+      text-align: center;
+      width: 500px;
+       height: 240px;
+      align-content: center;
+      margin-right: 150px;
+      margin-top: 50px;
+      border-radius: 20px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      color: #2a2a2a;
+       padding-left: 30px;
+      padding-right: 30px;
+      background-color: #FEE6EE;
+      opacity: 0;
+      transform: translateY(50px);
+      animation: fadeInUp 1s ease forwards;
+      
+}
+.edd{
+      height: auto;
+      align-content: center;
+      background-color: #f9f9fddc;
+}
+.timeline{
+      position: relative;
+      max-width: 1200px;
+      margin: 100px auto;
+      z-index: 1;
+}
+.container{
+      padding: 10px 50px;
+      position: relative;
+      width: 50%;
+      animation:  movedown 1s linear forwards;
+      opacity: 0;
+      
+}
+@keyframes movedown{
+      0%{
+            opacity: 1;
+            transform: translateY(-30px);
+      }
+      100%{
+            opacity: 1;
+            transform: translateY(0px);
+      }
+}
+
+.container:nth-child(1){
+      animation-delay: 0s;
+}
+.container:nth-child(2){
+      animation-delay: 2s;
+}
+.container:nth-child(3){
+      animation-delay: 3s;
+}
+.container:nth-child(4){
+      animation-delay: 4s;
+}
+
+
+
+.left-container1{
+      left: -8%;
+}
+.left-container2{
+      left: -8%;
+}
+.right-container1{
+      left: 50%;
+}
+.right-container2{
+      left: 50%;
+}
+.container img{
+            position: absolute;
+            width: 50px;
+            border-radius: 50%;
+            top: 32px;
+            right:-20px;
+            z-index: 10;
+            
+}
+.right-container1 img{
+      left: -25px;
+       width: 50px;
+      
+}
+.right-container2 img{
+      left: -25px;
+       width: 50px;
+      
+}
+
+.timeline::after{
+      content: '';
+      position: absolute;
+      width: 6px;
+      height: 100%;
+      background: #3d3d3d;
+      top:0 ;
+      left: 50%;
+      margin-left: -3px;
+      z-index: -1;
+      animation: moveline 6s linear forwards;
+      
+}
+@keyframes moveline{
+      0%{
+            height: 0;
+      }
+      100%{
+            height: 100%;
+      }
+}
+
+
+
+.text-box4 h2{
+      font-weight: 600;
+       font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      color: #E11D48;
+      font-weight: 700;
+}
+.text-box4 small{
+        display: inline-block;
+      margin-bottom: 15px;
+      font-size: 15px;
+      padding-top: 10px;
+      font-weight: 600;
+      color:  #E11D48;
+}
+.left-container1-arrow{
+      height: 0;
+      width: 0;
+      position: absolute;
+      top: 28px;
+      z-index: 1;
+      border-top: 15px solid transparent;
+      border-bottom: 15px solid transparent;
+      border-left: 15px solid #44CFF8;
+      right: -14px;
+       box-shadow:0 20px 25px -5px rgb(0 0 0 /.2);
+}
+.left-container3-arrow{
+      height: 0;
+      width: 0;
+      position: absolute;
+      top: 28px;
+      z-index: 1;
+      border-top: 15px solid transparent;
+      border-bottom: 15px solid transparent;
+      border-left: 15px solid rgba(177, 5, 251, 0.732);
+      right: -14px;
+       box-shadow:0 20px 25px -5px rgb(0 0 0 /.2);
+}
+.right-container2-arrow{
+      height: 0;
+      width: 0;
+      position: absolute;
+      top: 28px;
+      z-index: 1;
+      border-top: 15px solid transparent;
+      border-bottom: 15px solid transparent;
+      border-right: 15px solid rgba(255, 5, 101, 0.732);
+      left: -14px;
+}
+.right-container4-arrow{
+      height: 0;
+      width: 0;
+      position: absolute;
+      top: 28px;
+      z-index: 1;
+      border-top: 15px solid transparent;
+      border-bottom: 15px solid transparent;
+      border-right: 15px solid rgba(36, 208, 1, 0.732);
+      left: -14px;
+}
+
+.degree{
+      font-weight: 700;
+      color: #fff;
+      font-size: 15px;
+      transition: all 0.5s ease-in-out;
+      padding-bottom: 6px;
+  transform: translate3d(0px, 0px, 30px); 
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.degree:hover{
+      transform: translate3d(0px, 0px, 60px);
+}
+.figeru{
+      background-color: #fff;
+      border-radius: 50%;
+      width: 80px;
+      height: 80px;
+}
+.pure{
+      font-size: 18px;
+      font-weight: 700;
+      color: #fff;
+          transition: all 0.5s ease-in-out;
+  transform: translate3d(0px, 0px, 30px); 
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.pure:hover{
+      transform: translate3d(0px, 0px, 60px);
+}
+
+
+
+
+.parent {
+  width: 550px;
+  padding: 20px;
+  margin-left: -10px;
+  perspective: 1000px;
+}
+.parent2 {
+  width: 550px;
+  padding: 20px;
+  padding-left: 15px;
+  margin-left: -10px;
+  perspective: 1000px;
+}
+.parent4 {
+  width: 550px;
+  padding: 20px;
+  padding-left: 15px;
+  margin-left: -10px;
+  perspective: 1000px;
+}
+
+.card {
+
+  height: 273px;
+  transform-style: preserve-3d;
+  background: linear-gradient(135deg,#0000 18.75%,#f3f3f3 0 31.25%,#0000 0),repeating-linear-gradient(45deg,#f3f3f3 -6.25% 6.25%,#ffffff 0 18.75%);
+  background-position: 0 0, 0 0;
+  background-color: #f0f0f0;
+  width: 100%;
+  transition: all 0.5s ease-in-out;
+  box-shadow:0 20px 25px -5px rgb(0 0 0 /.2);
+  border-radius: 15px;
+  margin-left: -50px;
+}
+.card2{
+
+  height: 268px;
+  transform-style: preserve-3d;
+  background: linear-gradient(135deg,#0000 18.75%,#f3f3f3 0 31.25%,#0000 0),
+      repeating-linear-gradient(45deg,#f3f3f3 -6.25% 6.25%,#ffffff 0 18.75%);
+  background-position: 0 0, 0 0;
+  background-color: #f0f0f0;
+  width: 100%;
+  transition: all 0.5s ease-in-out;
+  box-shadow:0 20px 25px -5px rgb(0 0 0 /.2);
+  border-radius: 15px;
+}
+.card3{
+
+  height: 268px;
+  transform-style: preserve-3d;
+  background: linear-gradient(135deg,#0000 18.75%,#f3f3f3 0 31.25%,#0000 0),
+      repeating-linear-gradient(45deg,#f3f3f3 -6.25% 6.25%,#ffffff 0 18.75%);
+  background-position: 0 0, 0 0;
+  background-color: #f0f0f0;
+  width: 100%;
+  transition: all 0.5s ease-in-out;
+  box-shadow:0 20px 25px -5px rgb(0 0 0 /.2);
+  border-radius: 15px;
+  margin-left: -60px;
+}
+.card4{
+
+  height: 268px;
+  transform-style: preserve-3d;
+  background: linear-gradient(135deg,#0000 18.75%,#f3f3f3 0 31.25%,#0000 0),
+      repeating-linear-gradient(45deg,#f3f3f3 -6.25% 6.25%,#ffffff 0 18.75%);
+  background-position: 0 0, 0 0;
+  background-color: #f0f0f0;
+  width: 100%;
+  transition: all 0.5s ease-in-out;
+  box-shadow:0 20px 25px -5px rgb(0 0 0 /.2);
+  border-radius: 15px;
+}
+
+.card:hover {
+  background-position: -100px 100px, -100px 100px;
+  transform: rotate3d(0.5, 1, 0, 30deg);
+}
+.card2:hover {
+  background-position: -100px 100px, -100px 100px;
+  transform: rotate3d(0.5, 1, 0, -20deg);
+}
+.card3:hover {
+  background-position: -100px 100px, -100px 100px;
+  transform: rotate3d(0.5, 1, 0, 30deg);
+}
+.card4:hover {
+  background-position: -100px 100px, -100px 100px;
+  transform: rotate3d(0.5, 1, 0, -20deg);
+}
+
+.content-box {
+  background: rgba(4, 193, 250, 0.732);
+  transition: all 0.5s ease-in-out;
+  padding: 60px 25px 25px 25px;
+  transform-style: preserve-3d;
+  border-radius: 15px;
+}
+.content-box2 {
+  background: rgba(255, 5, 101, 0.732);
+  transition: all 0.5s ease-in-out;
+  padding: 60px 25px 25px 25px;
+  transform-style: preserve-3d;
+  border-radius: 15px; 
+  padding-left: 40px;
+  height: 183px;
+  
+}
+.content-box3 {
+  background: rgba(177, 5, 251, 0.732);
+  transition: all 0.5s ease-in-out;
+  padding: 60px 25px 25px 25px;
+  transform-style: preserve-3d;
+  border-radius: 15px; 
+  padding-left: 40px;
+  height: 183px;
+  
+}
+.content-box4 {
+  background: rgba(36, 208, 1, 0.732);
+  transition: all 0.5s ease-in-out;
+  padding: 60px 25px 25px 25px;
+  transform-style: preserve-3d;
+  border-radius: 15px; 
+  padding-left: 40px;
+  height: 183px;
+  
+}
+
+.content-box .card-title {
+  display: inline-block;
+  color: white;
+  font-size: 25px;
+  font-weight: 900;  
+  transition: all 0.5s ease-in-out;
+  transform: translate3d(0px, 0px, 50px);
+}
+.content-box2 .card-title {
+  display: inline-block;
+  color: white;
+  font-size: 25px;
+  font-weight: 900;  
+  transition: all 0.5s ease-in-out;
+  transform: translate3d(0px, 0px, 50px);
+}
+.content-box3 .card-title {
+  display: inline-block;
+  color: white;
+  font-size: 25px;
+  font-weight: 900;  
+  transition: all 0.5s ease-in-out;
+  transform: translate3d(0px, 0px, 50px);
+}
+.content-box4 .card-title {
+  display: inline-block;
+  color: white;
+  font-size: 25px;
+  font-weight: 900;  
+  transition: all 0.5s ease-in-out;
+  transform: translate3d(0px, 0px, 50px);
+}
+
+.content-box .card-title:hover {
+  transform: translate3d(0px, 0px, 60px);
+}
+.content-box2 .card-title:hover {
+  transform: translate3d(0px, 0px, 60px);
+}
+.content-box3 .card-title:hover {
+  transform: translate3d(0px, 0px, 60px);
+}
+.content-box4 .card-title:hover {
+  transform: translate3d(0px, 0px, 60px);
+}
+
+.content-box .card-content {
+  margin-top: 10px;
+  font-size: 15px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 700;
+  color: #f2f2f2;
+  transition: all 0.5s ease-in-out;
+  transform: translate3d(0px, 0px, 30px);
+}
+.content-box2 .card-content {
+  margin-top: 10px;
+  font-size: 15px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 700;
+  color: #f2f2f2;
+  transition: all 0.5s ease-in-out;
+  transform: translate3d(0px, 0px, 30px);
+}
+.content-box3 .card-content {
+  margin-top: 10px;
+  font-size: 15px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 700;
+  color: #f2f2f2;
+  transition: all 0.5s ease-in-out;
+  transform: translate3d(0px, 0px, 30px);
+}
+.content-box4 .card-content {
+  margin-top: 10px;
+  font-size: 15px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 700;
+  color: #f2f2f2;
+  transition: all 0.5s ease-in-out;
+  transform: translate3d(0px, 0px, 30px);
+}
+
+.content-box .card-content:hover {
+  transform: translate3d(0px, 0px, 60px);
+}
+
+.content-box2 .card-content:hover {
+  transform: translate3d(0px, 0px, 60px);
+}
+.content-box3 .card-content:hover {
+  transform: translate3d(0px, 0px, 60px);
+}
+.content-box4 .card-content:hover {
+  transform: translate3d(0px, 0px, 60px);
+}
+
+
+.content-box .see-more {
+  cursor: pointer;
+  margin-top: 1rem;
+  display: inline-block;
+  font-weight: 900;
+  font-size: 9px;
+  text-transform: uppercase;
+  color: rgb(7, 185, 255);
+  background: rgb(255, 255, 255);
+  padding: 0.5rem 0.7rem;
+  transition: all 0.5s ease-in-out;
+  transform: translate3d(0px, 0px, 20px);
+}
+.content-box2 .see-more {
+  cursor: pointer;
+  margin-top: 1rem;
+  display: inline-block;
+  font-weight: 900;
+  font-size: 9px;
+  text-transform: uppercase;
+  color: rgb(7, 185, 255);
+  background: rgb(255, 255, 255);
+  padding: 0.5rem 0.7rem;
+  transition: all 0.5s ease-in-out;
+  transform: translate3d(0px, 0px, 20px);
+}
+
+.content-box .see-more:hover {
+  transform: translate3d(0px, 0px, 60px);
+}
+.content-box2 .see-more:hover {
+  transform: translate3d(0px, 0px, 60px);
+}
+
+.animate__animated.animate__bounce {
+  --animate-duration: 2s;
+   font-size: 40px;
+      text-align: center;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      font-weight: 700;
+      padding-top: 35px;
+      padding-bottom: -20px;
+      color: #373737;
+}
+
+:root {
+  --animate-duration: 900ms;
+  --animate-delay: 0.9s;
+}
+
+
+
+
+
+.timeline-image {
+  position:absolute;
+  left: 598px; 
+  top: 25px;   
+  z-index: 2;
+  
+}
+
+.timeline-image img {
+  width: 40px;       
+  height: 40px;
+  border-radius: 50%;
+  
+}
+.timeline-image1 {
+  position:absolute;
+  left: 5px; 
+  top: 25px;   
+  z-index: 2;
+  
+}
+
+.timeline-image1 img {
+  width: 40px;       
+  height: 40px;
+  border-radius: 50%;
+  
+}
+.timeline-image2 {
+  position:absolute;
+  left: 605px; 
+  top: 20px;   
+  z-index: 2;
+  
+}
+
+.timeline-image2 img {
+  width: 50px;       
+  height: 40px;
+  border-radius: 50%;
+  
+}
+
+
+
+
+
+
+
+    .skills-section {
+      margin: 50px auto;
+      width: 600px;
+      height: 400px;
+      text-align: center;
+      margin-bottom: 150px;
+    }
+
+    .skill{
+      background-color: #FBF3FB;
+      margin-top: -50px;
+      padding-top: 25px;
+      height: 800px;
+      align-content: center;
+       width: 100%;
+  position: relative;
+  overflow: hidden;
+
+    }
+
+    .skills-section h2 {
+      font-size: 2rem;
+      margin-bottom: 35px;
+      text-align: center;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      font-weight: bold;
+    }
+
+    
+    .tabs {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-bottom: 30px;
+      margin-left: -100px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+ 
+    }
+
+    .tab {
+      padding: 10px 25px;
+      border-radius: 25px;
+      background: #f2f2f2;
+      cursor: pointer;
+      font-weight: bold;
+      border: 2px solid transparent;
+      transition: 0.3s ease;
+    }
+
+    .tab.active {
+      background: #a855f7;
+      color: white;
+      box-shadow: 0px 4px 6px rgba(0,0,0,0.2);
+    }
+
+    
+    .bondom-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      justify-items: center;
+     
+    }
+
+    .bondom {
+      background: white;
+      padding: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      width: 500px;
+      margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 25px;
+  box-sizing: border-box;
+  border: 1px solid white;
+  backdrop-filter: blur(6px);
+  border-radius: 17px;
+  cursor: pointer;
+  font-weight: bolder;
+  color: black;
+   transform: translateY(50px);
+      animation: fadeInUp 1s ease forwards;
+    }
+      .bondom1{
+      background: white;
+      padding: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      width: 250px;
+      margin-bottom: 15px;
+      margin-right: 15px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 25px;
+  box-sizing: border-box;
+  border: 1px solid white;
+  backdrop-filter: blur(6px);
+  border-radius: 17px;
+  cursor: pointer;
+  font-weight: bolder;
+  color: black;
+   transform: translateY(50px);
+      animation: fadeInUp 1s ease forwards;
+    }
+
+.bondom:active {
+  transform: scale(0.95) rotateZ(1.7deg);
+}
+.bondom1:active {
+  transform: scale(0.95) rotateZ(1.7deg);
+}
+    .bondom:hover {
+      transform: translateY(-5px);
+  border: 1px solid black;
+  transform: scale(1.05);
+  
+
+    }
+
+    .bondom h3 {
+      font-size: 1.2rem;
+      margin: 0 0 10px;
+    }
+
+    .bondom p {
+      font-size: 0.9rem;
+      color: #555;
+    }
+      .bondom1:hover {
+      transform: translateY(-5px);
+  border: 1px solid black;
+  transform: scale(1.05);
+
+    }
+
+    .bondom1 h3 {
+      font-size: 1.2rem;
+      margin: 0 0 10px;
+    }
+
+    .bondom1 p {
+      font-size: 0.9rem;
+      color: #555;
+    }
+.baby{
+      display: flex;
+      flex-direction: row;
+      margin-left: -150px;
+      
+}
+.baby1{
+      display: flex;
+}
+
+    .og{
+      width: 600px;
+      
+    }
+    .devara{
+      width: 700px;
+      height: 350px;
+      padding-top: 25px;
+      padding-bottom: 25px;
+      padding-left: 200px;
+      margin-left: -150px;
+      margin-top: 15px;
+      border-radius: 15px;
+      background-color: #fff;
+      border: 2px solid #fff;
+      box-shadow: 0 1px 5px rgba(0,0,0,0.15),0 1px 2px rgba(0,0,0,0.26);
+    }
+
+    
+    .tab-content {
+      display: none;
+    }
+    .tab-content.active {
+      display: grid;
+    }
+
+
+
+
+
+      
+.gani1{
+      font-size: 23px;
+      font-weight: 700;
+      padding-bottom: 25px;
+      color: #9333EA;
+}
+.gani2{
+      font-size: 23px;
+      font-weight: 700;
+      padding-bottom: 25px;
+      color:#2563EB;
+}
+.gani3{
+      font-size: 23px;
+      font-weight: 700;
+      padding-bottom: 25px;
+      color:#16A34A;
+}
+.gani4{
+      font-size: 23px;
+      font-weight: 700;
+      padding-bottom: 25px;
+      color:#E11D48;
+}
+.ratha{
+      font-size: 17px;
+}
+.agent1{
+      font-size: 30px;
+      border: 1px solid transparent;
+      border-radius: 50%;
+      width: 60px;
+      align-content: center;
+      margin-left: 220px;
+      margin-bottom: 15px;
+      height: 60px;
+      background-color: #DB7AD7;
+}
+.agent2{
+      font-size: 30px;
+      border: 1px solid transparent;
+      border-radius: 50%;
+      width: 60px;
+      align-content: center;
+      margin-left: 220px;
+      margin-bottom: 15px;
+      height: 60px;
+      background-color:#7794F9;
+}
+.agent3{
+      font-size: 30px;
+      border: 1px solid transparent;
+      border-radius: 50%;
+      width: 60px;
+      align-content: center;
+      margin-left: 220px;
+      margin-bottom: 15px;
+      height: 60px;
+      background-color:#39D8A6;
+}
+.agent4{
+      font-size: 30px;
+      border: 1px solid transparent;
+      border-radius: 50%;
+      width: 60px;
+      align-content: center;
+      margin-left: 220px;
+      margin-bottom: 15px;
+      height: 60px;
+      background-color:#F672A9;
+}
+.mca{
+ 
+      font-weight: 700;
+}
+.vjy{
+      color: #5e2cb6;
+      font-size: 70px;
+      font-size: 100px;
+      padding-right: 25px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      font-weight:800;
+      
+}
+.l1{
+      font-size: 40px;
+      padding-left: 175px;
+      padding-top: 220px;
+      color: #111827;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      font-weight: 600;
+}
+.me{
+      font-size: 25px;
+      margin-left: 175px;
+      margin-top: 30px;
+      padding-left: 22px;
+      padding-top: 5px;
+      align-items: center;
+      padding-bottom: 5px;
+      padding-right: 22px;
+      border: 3px solid rgb(0, 140, 255);;
+      background-color: transparent;
+      color:rgb(0, 140, 255);
+      border-radius: 8px ;
+      transition: transform 400ms;
+      cursor: pointer;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      font-weight: 500;
+}
+.me:hover{
+      font-weight: 500;
+      background-color:rgb(0, 140, 255);
+      border: 3px solid transparent;
+      transform: scale(1.1);
+      color: #fff;
+}
+.l2{
+      font-size: 40px;
+      padding-left: 175px;
+      padding-top: 15px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      font-weight: 600;
+      margin-bottom: 15px;
+      color: #111827;
+}
+.care{
+      height: 650px;
+      display: flex;
+      flex-direction: row;
+      background-color: #ffffff;
+      justify-content: space-between;
+}
+.care-left{
+      padding-left: 50px;
+}
+.care-right{
+      padding-right: 100px;
+      padding-top: 100px;
+}
+.l3{
+      font-size: 25px;
+      padding-top: 10px;
+
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      color: #2E323C;
+}
+.adi{
+      font-size: 25px;
+      padding-top: 10px;
+      font-weight: 700;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      color: #1a4ef9;
+}
+.l4{
+      font-size: 40px;
+      padding-bottom: 15px;
+      color: #3c3c3c;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      font-weight: 700;
+}
+.resume{
+      font-size: 18px;
+      padding-left: 15px;
+      padding-right: 15px;
+      margin-top: 35px;
+      border-radius: 5px;
+      border: 2px solid transparent;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      font-weight: 600;
+      background-color: #0056B3;
+      color: #fff;
+      transition: transform 400ms;
+}
+.resume:hover{
+      background-color: #16b13a;
+      transform: scale(1.2);
+      cursor: pointer;
+}
+.st{
+      width: 800px;
+}
+.carr{
+      margin-top: 85px;
+      margin-left: 60px;
+      border-radius: 50%;
+      border: 6px solid #616366;
+      height: 500px;
+      width: 400px;
+
+      
+}
+.additional{
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+     margin-left:150px;
+     margin-right: 50px;
+}
+.box1{
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      height: 350px;
+      width: 300px;
+      margin-bottom: 60px;
+      align-items: center;
+  overflow: hidden;
+  background: #fff;
+  position: relative;
+  box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.438);
+  border-radius: 10px;
+
+}
+
+.box1::after,
+.box1::before {
+  width: 100px;
+  height: 100px;
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  transition: .5s linear;
+}
+
+
+.box1::after {
+  top: -20px;
+  left: -20px;
+  background-color: rgba(125, 214, 66, 0.603);
+  animation: animFirst 5s linear infinite;
+}
+
+.box1::before {
+  background-color: rgb(226, 223, 54);
+  top: 70%;
+  left: 70%;
+  animation: animSecond 5s linear infinite;
+  animation-delay: 3s;
+}
+
+
+.box1:hover {
+  box-shadow: 0px 0px 10px rgba(36, 36, 36, 0.432)
+}
+
+.box1:hover::after {
+  left: 80px;
+  transform: scale(1.3);
+}
+
+.box1:hover::before {
+  left: -10px;
+  transform: scale(1.3);
+}
+
+
+.box2{
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      height: 350px;
+      width: 300px;
+      margin-bottom: 60px;
+      align-items: center;
+  overflow: hidden;
+  background: #fff;
+  position: relative;
+  box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.438);
+  border-radius: 10px;
+
+}
+
+.box2::after,
+.box2::before {
+  width: 100px;
+  height: 100px;
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  transition: .5s linear;
+}
+
+
+.box2::after {
+  top: -20px;
+  left: -20px;
+  background-color: rgba(255, 102, 0, 0.603);
+  animation: animFirst 5s linear infinite;
+}
+
+.box2::before {
+  background-color: rgb(54, 209, 226);
+  top: 70%;
+  left: 70%;
+  animation: animSecond 5s linear infinite;
+  animation-delay: 3s;
+}
+
+
+.box2:hover {
+  box-shadow: 0px 0px 10px rgba(36, 36, 36, 0.432)
+}
+
+.box2:hover::after {
+  left: 80px;
+  transform: scale(1.3);
+}
+
+.box2:hover::before {
+  left: -10px;
+  transform: scale(1.3);
+}
+.box3{
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      height: 350px;
+      width: 300px;
+      margin-bottom: 60px;
+      align-items: center;
+  overflow: hidden;
+  background: #fff;
+  position: relative;
+  box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.438);
+  border-radius: 10px;
+
+}
+
+.box3::after,
+.box3::before {
+  width: 100px;
+  height: 100px;
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  transition: .5s linear;
+}
+
+
+.box3::after {
+  top: -20px;
+  left: -20px;
+  background-color: rgba(214, 211, 66, 0.603);
+  animation: animFirst 5s linear infinite;
+}
+
+.box3::before {
+  background-color: rgb(226, 54, 54);
+  top: 70%;
+  left: 70%;
+  animation: animSecond 5s linear infinite;
+  animation-delay: 3s;
+}
+
+
+.box3:hover {
+  box-shadow: 0px 0px 10px rgba(36, 36, 36, 0.432)
+}
+
+.box3:hover::after {
+  left: 80px;
+  transform: scale(1.3);
+}
+
+.box3:hover::before {
+  left: -10px;
+  transform: scale(1.3);
+}
+
+.sl1{
+      cursor: default;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 34px;
+  letter-spacing: 2px;
+  color: #212121;
+  background-color: rgba(255, 255, 255, 0.074);
+  border: 1px solid rgba(255, 255, 255, 0.222);
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(3px);
+  border-radius: 10px;
+  transition: all ease .3s;   
+
+}
+
+
+
+.sl3{
+     
+      text-align: center;
+      font-size: 30px;
+      align-content: center;
+      margin-right: 150px;
+      margin-left: 150px;
+      padding-left: 10px;
+      padding-right: 10px;
+      color: #fff;
+      cursor: pointer;
+       height: 230px;
+  width: 350px;
+  background-image: linear-gradient(to top,   #9333EA,#bc7ff5,#bc7ff5,#bc7ff5, #9333EA);
+  box-shadow: rgba(0, 0, 0, 0.24) -20px 30px 10px;
+  border-radius: 15px;
+}
+.sl2{
+      
+     text-align: center;
+      font-size: 30px;
+      align-content: center;
+      padding-left: 10px;
+      padding-right: 10px;
+      margin-left: 150px;
+      color: #fff;
+      cursor: pointer;
+       height: 230px;
+         padding-left: 10px;
+      padding-right: 10px;
+  width: 350px;
+  background-image: linear-gradient(to top,   #9333EA,#bc7ff5,#bc7ff5,#bc7ff5, #9333EA);
+  box-shadow: rgba(0, 0, 0, 0.24) -20px 30px 10px;
+  border-radius: 15px;
+}
+.text2{
+      font-size: 20px;
+      padding-top: 8px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      font-weight: 400;
+}
+.text1{
+      font-size: 30px;
+      font-family: raleway;
+      font-weight: 400;
+      padding-top: 12px;
+       
+}
+
+.creative{
+      text-align: center;
+      font-size: 40px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      font-weight: 700;
+      color: #000000;
+      padding-top: 60px;
+      padding-bottom: 40px;
+}
+
+.skil{
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      height: 550px;
+}
+.skil-left{
+      margin-left: 230px;
+      align-content: center;
+}
+.txt1{
+      font-size: 30px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      font-weight: 500;
+      color: #353b48;
+}
+.txt2{
+      color: #353b48;
+      font-size: 20px;
+      padding-top: 10px; font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      font-weight: 500;
+      padding-bottom: 10px;
+}
+
+.project{
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      margin-left: 150px;
+      margin-right: 150px;  
+}
+.project:hover{
+      color: #000;
+}
+.pro{
+      text-align: center;
+      padding-bottom: 40px;
+      font-size: 40px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      font-weight: 600;
+      color: #efebeb;
+}
+.p1{
+      background-color: #222222;
+      height: 480px;
+      text-align: center;
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+      width: 350px;
+      border-radius: 15px;
+      transition: transform 400ms;
+}
+.p1:hover{
+      background-color: #7695FF;
+      transform: scale(1.1);
+}
+.p11:hover{
+      background-color: #7695FF;
+      transform: scale(1.1);
+}
+.p111:hover{
+      background-color: #7695FF;
+      transform: scale(1.1);
+}
+.p11{
+      background-color: #222222;
+      height: 480px;
+      text-align: center;
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+      width: 350px;
+      border-radius: 15px;
+      transition: transform 400ms;
+}
+.p111{
+      background-color: #222222;
+      height: 480px;
+      text-align: center;
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+      width: 350px;
+      border-radius: 15px;
+      transition: transform 400ms;
+}
+.out{
+      font-size: 18px;
+      border-radius: 7px;
+      height: 45px;
+      border: 2px solid transparent;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      font-weight: 600;
+      background-color: rgb(255, 102, 0);
+      color: #fff;
+      transition: transform 400ms;
+      width: 150px;
+}
+
+.out:hover{
+      cursor: pointer;
+      transform: scale(1.2);
+      background-color:#16b13a;
+      color: #fff;
+}
+
+.max{
+      background-color: #2E2C57;
+      height: 660px;
+      align-content: center;
+}
+.p2{
+      font-size: 20px;
+      color: #fff;
+      padding-top: 10px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      font-weight: 600;
+}
+.rec{
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+}
+.skilled{
+  padding-top: 15px;
+  height: 800px;
+  align-content: center;
+  background-color: #F3F6FF;
+}
+
+.promax{
+      padding-top: 85px;
+}
+
+.content{
+      color: #fff;
+      padding-top: 10px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.con{
+      padding-left: 20px;
+      padding-right: 20px;
+}
+
+#contact {
+      max-width: 500px;
+      margin: 0 auto;
+      padding: 2rem;
+      margin-left: 300px;
+      height: 472px;
+      align-content: center;
+    }
+    
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+    
+    label {
+      margin-top: 1rem;
+    }
+    
+    input, textarea {
+      padding: 10px;
+      margin-top: 5px;
+      font-size: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+    
+    button {
+      margin-top: 1.5rem;
+      padding: 10px 20px;
+      background-color: #007bff;
+      color: white;
+      font-size: 1rem;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    
+    button:hover {
+      background-color: #0056b3;
+    }
+    .cont{
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+    }
+    .cont-right{
+      width: 100%;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      font-weight: 600;
+    }
+
+
+.head{
+      font-size: 20px;
+      padding-left: 50px;
+      margin-top: -45px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      font-weight: 700;
+  }
+  .thoka{
+      font-size: 20px;
+      padding-left: 50px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      font-weight: 500;
+  }
+  .symbol{
+      color:#0d45fc;
+      font-size: 30px;
+  }
+  .kindha{
+      color: #000;
+  }
+.cont-left{
+      margin-left: 200px;
+      margin-top: 130px;
+      margin-bottom: 150px;
+}
+.txt5{
+      text-align: center;
+      padding-top: 20px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      font-size: 30px;
+}
+.submit{
+      font-weight: 600;
+      transition: transform 400ms;
+      width: 200px;
+      height: 42px;
+      margin-top: 100px;
+}
+.submit:hover{
+      transform: scale(1.1);
+      background-color: #1c8c36;
+      
+}
+.footer{
+      background-color: #000;
+      color: #fff;
+      margin-top: 100px;
+      text-align: center;
+      align-content: center;
+      height: 55px;
+}
+.f1{
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.f2{
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      color: yellow;
+      font-weight: 600;   
+}
+.icon{
+      color: #fff;
+      margin-left: 185px;
+      margin-top: 30px;
+      font-size: 25px;
+      transition: all 0.4s ease;
+}
+.icon-1{
+      color: #fff;
+      padding-right: 15px;      
+      transition: all 0.3s ease;
+}
+.icon-2{
+      color: #fff;
+      padding-right: 15px;
+      transition: all 0.3s ease;
+}
+.area{
+      max-height: 100px;
+      max-width: 485px;
+}
+.icon-3{
+      color: #fff;
+      transition: all 0.3s ease;
+ 
+}
+.icon-1:hover{
+      color:#007bff;
+      transform: scale(1.2);
+      
+}
+.icon-2:hover{
+      color:#007bff;
+      transform: scale(1.2);
+      
+}
+.icon-3:hover{
+      color:#007bff;
+      transform: scale(1.2); 
+}
+
+
